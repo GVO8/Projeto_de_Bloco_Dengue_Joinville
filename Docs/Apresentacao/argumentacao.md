@@ -27,7 +27,7 @@ A dengue cresce no Sul do Brasil, e os dados para acompanhá-la são públicos: 
 |---|---|
 | **Social (S)** | Saúde pública e acesso à informação: o cidadão consulta a situação da dengue sem conhecimento técnico. |
 | **Governança (G)** | Transparência e uso responsável de IA: modelo **local** (nenhum texto sai da máquina), escopo restrito (só dengue em Joinville), números auditáveis, aviso de limitações e erros tratados com orientação. |
-| **ODS 3** — Saúde e Bem-Estar (3.3) | Combate à dengue, doença tropical negligenciada: informação para acompanhar e agir. |
+| **ODS 3** — Saúde e Bem-Estar (3.3) | Combate à dengue, doença tropical negligenciada: informação para acompanhar e agir. A aplicação alerta para surtos e casos de sensação de insegurança da população, sendo útil para decidir quando tomar providências emergenciais quando um surto grave é identificado. Auxiliando a descobrir quando concentrar esforços e dinheiro público nas políticas contra à dengue. |
 | **ODS 16** — Instituições Eficazes (16.10) | Acesso público à informação: dados abertos tornados consultáveis em linguagem natural. |
 | **ODS 17** — Parcerias e Meios | Uso exclusivo de dados abertos (InfoDengue e notícias públicas). |
 
@@ -171,7 +171,7 @@ O passo a passo completo para Windows está no `README.md` do repositório. Resu
 
 | Item da entrega | Situação |
 |---|---|
-| Código no GitHub, com link neste documento | Pronto após o `git push` |
+| Código no GitHub, com link neste documento | Pronto |
 | Project Charter e Data Summary Report atualizados | Pronto |
 | Opção 1 (memória conversacional) integrada ao dashboard | Pronto |
 | Documentação de arquitetura, API e escolha do modelo | Pronto |
