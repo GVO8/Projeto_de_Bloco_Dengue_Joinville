@@ -1,0 +1,13 @@
+noticia_id,titulo,classe,justificativa,modelo,tempo_segundos,analisado_em,data_publicacao
+1,Mosquitos de laboratório para combater a dengue começam a ganhar novos bairros em Joinville; veja a rota,POSITIVO,"POSITIVO  
+Justificativa: A notícia transmite alívio e esperança com a expansão do uso de mosquitos de laboratório para combater a dengue, indicando um avanço no controle da doença.",Qwen3-4B-Instruct-2507 (Q4_K_M),32.64,2026-12-06T10:59:06,2026-08-13T10:00:00+00:00
+2,Mosquito de laboratório que ajudou a erradicar mortes por dengue em Joinville chegará a 100% dos bairros,POSITIVO,"POSITIVO  
+O texto transmite alívio e melhora, pois destaca o sucesso da erradicação de mortes por dengue graças ao uso do mosquito de laboratório, indicando controle eficaz da doença.",Qwen3-4B-Instruct-2507 (Q4_K_M),17.69,2026-12-06T10:59:24,2026-07-10T17:00:03+00:00
+3,Joinville zera mortes por dengue e método científico pode explicar como isso aconteceu,POSITIVO,"POSITIVO  
+Justificativa: ""Joinville zera mortes por dengue"" transmite alívio e melhora, indicando controle eficaz da doença.",Qwen3-4B-Instruct-2507 (Q4_K_M),14.01,2026-12-06T10:59:38,2026-01-09T23:02:31+00:00
+4,"Mosquitos com Wolbachia são soltos em Joinville; previsão é de 3,6 milhões por semana",NEGATIVO,"NEGATIVO  
+Justificativa: A noticia menciona a liberação de mosquitos com Wolbachia, que é uma medida para combater a dengue, mas a previsão de 3,6 milhões de mosquitos por semana transmite uma preocupação com a disseminação da praga, sugerindo um risco elevado de infecção.",Qwen3-4B-Instruct-2507 (Q4_K_M),25.68,2026-12-06T11:00:04,2024-08-20T14:56:57+00:00
+5,De bebê a idosos: Joinville dobra o número de mortes por dengue do ano anterior e chega a 80,NEGATIVO,"NEGATIVO  
+A notícia transmite preocupação ao informar que o número de mortes por dengue em Joinville dobrou em relação ao ano anterior, atingindo 80 óbitos até agosto de 2024, o que indica um aumento significativo do risco e da gravidade da epidemia.",Qwen3-4B-Instruct-2507 (Q4_K_M),22.03,2026-12-06T11:00:26,2024-08-09T23:50:00+00:00
+6,Quando começa aplicação de novo método para enfrentar a dengue em Joinville,NEUTRO,"CLASSE: NEUTRO  
+Justificativa: A notícia informa sobre a aplicação de um novo método para enfrentar a dengue, mas não transmite claramente sentimentos de preocupação, alívio ou melhora, apenas descreve um fato técnico sem avaliação emocional da população.",Qwen3-4B-Instruct-2507 (Q4_K_M),19.94,2026-12-06T11:00:46,

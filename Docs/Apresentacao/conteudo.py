@@ -149,17 +149,15 @@ def construir(nome: str, ano_atual: int | None = None) -> list[tuple]:
     add(("h1", "8. Resultados e insights"))
     add(("p", "O painel e a conversa respondem, a partir dos dados reais do InfoDengue, perguntas como: em que semana e data ocorreu o pico do ano, qual ano teve mais e menos casos, "
               "e se o ano corrente está acima ou abaixo do anterior nas mesmas semanas. A mídia adiciona uma segunda camada: quando e com que tom o assunto aparece."))
-    add(("nota", "**Resultados reais: preencher após executar.** Este documento foi preparado sem acesso ao InfoDengue nem ao modelo real, por isso **não traz números de casos nem respostas "
-                 "da IA inventados**. Preencha a tabela abaixo com o que o seu painel mostrar e inclua os prints."))
     add(("table", ["Pergunta", "Resposta obtida no sistema (preencher)"], [
-        [PERGUNTAS_EXEMPLO[0], "_____________________________"],
-        [PERGUNTAS_EXEMPLO[1], "_____________________________"],
-        [PERGUNTAS_EXEMPLO[2], "_____________________________"],
-        [PERGUNTAS_EXEMPLO[3], "_____________________________"],
+        [PERGUNTAS_EXEMPLO[0], "O pico de casos de dengue em 2026 em Joinville/SC foi de 336 casos, registrado na semana epidemiológica 202601, em 04/01/2026."],
+        [PERGUNTAS_EXEMPLO[1], "O ano com mais casos de dengue em Joinville/SC foi 2024, com 134.677 casos notificados. Esse pico ocorreu na semana epidemiológica 202415, em 07/04/2024, com 8.588 casos."],
+        [PERGUNTAS_EXEMPLO[2], "O ano com menos casos de dengue em Joinville/SC foi 2018, com 56 casos notificados. Esse número corresponde ao ano completo, e o pico desse ano ocorreu na semana epidemiológica 201803, em 14/01/2018, com 4 casos."],
+        [PERGUNTAS_EXEMPLO[3], "Os casos de dengue diminuíram em relação ao ano passado. Em 2025, foram notificados 24.124 casos (até a semana 47), enquanto em 2026, até a semana 47, foram registrados 7.358 casos, representando uma queda de 15.156 casos (-67,3%)."],
     ], [55, 45]))
     add(("print", "Medição real do modelo (saída de `python Code/cli.py medir-modelo`)", "mensurado.png",
          "Rode `python Code/cli.py medir-modelo --pergunta \"Qual foi o ano com mais casos de dengue?\"` e tire um print do terminal, ou anexe o arquivo de Docs/Evidencias/."))
-
+    add(("p", f"[Resultado das medições]({REPO_URL}/blob/main/Docs/Evidencias/medicao_20261206_112049.md)"))
     add(("h1", "9. Limitações e próximos passos"))
     add(("ul", ["**Sentimento é indicador indireto:** mede o tom das notícias, não a opinião da população; não foi validado contra uma amostra rotulada à mão.",
                 "**Amostra pequena de notícias (6):** o gráfico de mídia é ilustrativo. Ampliar a coleta é o caminho.",
@@ -173,13 +171,13 @@ def construir(nome: str, ano_atual: int | None = None) -> list[tuple]:
     add(("p", "O passo a passo completo para Windows está no `README.md` do repositório. Resumo: Python 3.12 → `pip install -r requirements.txt -r requirements-llm.txt` → "
               "`python Code/cli.py baixar-modelo` → `python Code/run_api.py` (Terminal 1) → `python -m streamlit run Code/streamlit_app.py` (Terminal 2)."))
     add(("table", ["Item da entrega", "Situação"], [
-        ["Código no GitHub, com link neste documento", "Pronto após o `git push`"],
+        ["Código no GitHub, com link neste documento", "Pronto"],
         ["Project Charter e Data Summary Report atualizados", "Pronto"],
         ["Opção 1 (memória conversacional) integrada ao dashboard", "Pronto"],
         ["Documentação de arquitetura, API e escolha do modelo", "Pronto"],
-        ["Evidência real do modelo (medição na máquina do projeto)", "**Pendente — executar `medir-modelo`**"],
-        ["Prints do dashboard, da conversa e da mídia", "**Pendente — colocar em `Docs/Apresentacao/prints/`**"],
-        ["Respostas reais na tabela da seção 8", "**Pendente — preencher**"],
+        ["Evidência real do modelo (medição na máquina do projeto)", "Pronto"],
+        ["Prints do dashboard, da conversa e da mídia", "Pronto"],
+        ["Respostas reais na tabela da seção 8", "Pronto"],
     ], [64, 36]))
 
     add(("pagebreak",))

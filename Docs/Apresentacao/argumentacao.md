@@ -2,9 +2,9 @@
 
 **Projeto de Bloco · Ciência de Dados Aplicada · TP5 — Solução final**
 
-- **Autor:** [Seu nome]
+- **Autor:** Guilherme Vogt de Oliveira
 - **Repositório:** https://github.com/GVO8/Projeto_de_Bloco_Dengue_Joinville
-- **Data:** 23/11/2026
+- **Data:** 06/12/2026
 - **Caminho escolhido:** Opção 1 — memória conversacional com LLM local (Qwen3-4B)
 
 > **Em uma frase:** qualquer pessoa pergunta em português sobre os casos de dengue em Joinville; uma IA que roda no próprio computador transforma a pergunta em uma consulta ao InfoDengue e redige a resposta a partir de números calculados em código, enquanto um dashboard cruza a curva de casos com o tom da mídia.
@@ -95,7 +95,7 @@ Um modelo de 4 bilhões de parâmetros erra aritmética e comparações. Por iss
 
 Perguntas fora do escopo recebem uma recusa educada com exemplos do que perguntar. Não há dado sintético nas respostas: se o InfoDengue estiver fora do ar, o aplicativo informa o erro.
 
-> 🖼️ **INSERIR PRINT:** Conversa com os dados: resposta real e painel “Como a resposta foi obtida” (`prints/chat.png`). Rode a API e a interface, pergunte “Qual foi o ano com mais casos de dengue?” e tire um print expandindo “Como a resposta foi obtida”.
+![Conversa com os dados: resposta real e painel “Como a resposta foi obtida”](prints/chat.png)
 
 ## 5. O dashboard
 
@@ -112,9 +112,9 @@ Uma página inicial que mostra, de cima para baixo: **situação atual** (casos 
 
 O que é **calculado** e o que é **IA** vem sempre identificado, e a seção de mídia declara que o tom das notícias é um indicador **indireto** da preocupação.
 
-> 🖼️ **INSERIR PRINT:** Dashboard completo (`prints/dashboard.png`). Tire um print da página Dashboard com os gráficos carregados.
+![Dashboard completo](prints/dashboard.png)
 
-> 🖼️ **INSERIR PRINT:** Seção de mídia (após rodar `python Code/cli.py analisar-sentimentos`) (`prints/midia.png`). Tire um print da seção “A mídia como termômetro de preocupação”.
+![Seção de mídia (após rodar `python Code/cli.py analisar-sentimentos`)](prints/midia.png)
 
 ## 6. A IA: modelo local e engenharia de prompts
 
@@ -144,16 +144,16 @@ Temperatura 0,2 (respostas fiéis), uma chamada por vez (fila), limite de tempo 
 
 O painel e a conversa respondem, a partir dos dados reais do InfoDengue, perguntas como: em que semana e data ocorreu o pico do ano, qual ano teve mais e menos casos, e se o ano corrente está acima ou abaixo do anterior nas mesmas semanas. A mídia adiciona uma segunda camada: quando e com que tom o assunto aparece.
 
-> **Resultados reais: preencher após executar.** Este documento foi preparado sem acesso ao InfoDengue nem ao modelo real, por isso **não traz números de casos nem respostas da IA inventados**. Preencha a tabela abaixo com o que o seu painel mostrar e inclua os prints.
-
 | Pergunta | Resposta obtida no sistema (preencher) |
 |---|---|
-| Qual foi o pico de casos de dengue em 2026 em Joinville e quando foi? | _____________________________ |
-| Qual foi o ano com mais casos de dengue? | _____________________________ |
-| Qual foi o ano com menos casos de dengue? | _____________________________ |
-| Os casos de dengue subiram ou diminuíram em relação ao ano passado? | _____________________________ |
+| Qual foi o pico de casos de dengue em 2026 em Joinville e quando foi? | O pico de casos de dengue em 2026 em Joinville/SC foi de 336 casos, registrado na semana epidemiológica 202601, em 04/01/2026. |
+| Qual foi o ano com mais casos de dengue? | O ano com mais casos de dengue em Joinville/SC foi 2024, com 134.677 casos notificados. Esse pico ocorreu na semana epidemiológica 202415, em 07/04/2024, com 8.588 casos. |
+| Qual foi o ano com menos casos de dengue? | O ano com menos casos de dengue em Joinville/SC foi 2018, com 56 casos notificados. Esse número corresponde ao ano completo, e o pico desse ano ocorreu na semana epidemiológica 201803, em 14/01/2018, com 4 casos. |
+| Os casos de dengue subiram ou diminuíram em relação ao ano passado? | Os casos de dengue diminuíram em relação ao ano passado. Em 2025, foram notificados 24.124 casos (até a semana 47), enquanto em 2026, até a semana 47, foram registrados 7.358 casos, representando uma queda de 15.156 casos (-67,3%). |
 
-> 🖼️ **INSERIR PRINT:** Medição real do modelo (saída de `python Code/cli.py medir-modelo`) (`prints/mensurado.png`). Rode `python Code/cli.py medir-modelo --pergunta "Qual foi o ano com mais casos de dengue?"` e tire um print do terminal, ou anexe o arquivo de Docs/Evidencias/.
+![Medição real do modelo (saída de `python Code/cli.py medir-modelo`)](prints/mensurado.png)
+
+[Resultado das medições](https://github.com/GVO8/Projeto_de_Bloco_Dengue_Joinville/blob/main/Docs/Evidencias/medicao_20261206_112049.md)
 
 ## 9. Limitações e próximos passos
 
@@ -175,9 +175,9 @@ O passo a passo completo para Windows está no `README.md` do repositório. Resu
 | Project Charter e Data Summary Report atualizados | Pronto |
 | Opção 1 (memória conversacional) integrada ao dashboard | Pronto |
 | Documentação de arquitetura, API e escolha do modelo | Pronto |
-| Evidência real do modelo (medição na máquina do projeto) | **Pendente — executar `medir-modelo`** |
-| Prints do dashboard, da conversa e da mídia | **Pendente — colocar em `Docs/Apresentacao/prints/`** |
-| Respostas reais na tabela da seção 8 | **Pendente — preencher** |
+| Evidência real do modelo (medição na máquina do projeto) | Pronto |
+| Prints do dashboard, da conversa e da mídia | Pronto |
+| Respostas reais na tabela da seção 8 | Pronto |
 
 ---
 
